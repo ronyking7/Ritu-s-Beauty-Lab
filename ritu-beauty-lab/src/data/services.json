@@ -1,0 +1,28 @@
+[
+  {
+    "id": "eyelash-lifting",
+    "name": "Eyelash Lifting",
+    "price": 49
+  },
+  {
+    "id": "eyelash-extension",
+    "name": "Eyelash Extension",
+    "price": 89
+  },
+  {
+    "id": "face-wash",
+    "name": "Face Wash",
+    "price": 25
+  },
+  {
+    "id": "party-makeup",
+    "name": "Party Makeup",
+    "price": 120
+  },
+  {
+    "id": "hair-styling",
+    "name": "Hair Styling",
+    "price": 70
+  }
+]
+
